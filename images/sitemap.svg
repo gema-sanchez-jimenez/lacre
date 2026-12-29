@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" font-family="system-ui, sans-serif" font-size="15"><title>Mapa de navegación de Lacre</title><rect width="1000" height="640" fill="#f7f3fc"/>
+<path d="M190 312H230V72H270" fill="none" stroke="#6d28a8" stroke-width="1.5"/>
+<path d="M190 312H230V142H270" fill="none" stroke="#6d28a8" stroke-width="1.5"/>
+<path d="M190 312H230V312H270" fill="none" stroke="#6d28a8" stroke-width="1.5"/>
+<path d="M190 312H230V412H270" fill="none" stroke="#6d28a8" stroke-width="1.5"/>
+<path d="M190 312H230V472H270" fill="none" stroke="#6d28a8" stroke-width="1.5"/>
+<path d="M190 312H230V532H270" fill="none" stroke="#6d28a8" stroke-width="1.5"/>
+<path d="M190 312H230V592H270" fill="none" stroke="#6d28a8" stroke-width="1.5"/>
+<path d="M460 142H500V142H540" fill="none" stroke="#6d28a8" stroke-width="1.5"/>
+<path d="M730 142H755V142H780" fill="none" stroke="#6d28a8" stroke-width="1.5"/>
+<path d="M460 312H500V212H540" fill="none" stroke="#6d28a8" stroke-width="1.5"/>
+<path d="M460 312H500V266H540" fill="none" stroke="#6d28a8" stroke-width="1.5"/>
+<path d="M460 312H500V320H540" fill="none" stroke="#6d28a8" stroke-width="1.5"/>
+<path d="M460 312H500V374H540" fill="none" stroke="#6d28a8" stroke-width="1.5"/>
+<path d="M460 312H500V428H540" fill="none" stroke="#6d28a8" stroke-width="1.5"/>
+<rect x="30" y="290" width="160" height="44" rx="4" fill="#6d28a8" stroke="#6d28a8"/><text x="44" y="309" fill="#fff" font-weight="600">Inicio</text><text x="44" y="325" fill="#fff" font-size="11.5">index.html</text>
+<rect x="270" y="50" width="190" height="44" rx="4" fill="#c7aeea" stroke="#6d28a8"/><text x="284" y="69" fill="#2a1245" font-weight="600">Producto</text><text x="284" y="85" fill="#2a1245" font-size="11.5">producto.html</text>
+<rect x="270" y="120" width="190" height="44" rx="4" fill="#c7aeea" stroke="#6d28a8"/><text x="284" y="139" fill="#2a1245" font-weight="600">La startup</text><text x="284" y="155" fill="#2a1245" font-size="11.5">startup.html</text>
+<rect x="270" y="290" width="190" height="44" rx="4" fill="#c7aeea" stroke="#6d28a8"/><text x="284" y="309" fill="#2a1245" font-weight="600">Blog</text><text x="284" y="325" fill="#2a1245" font-size="11.5">blog.html</text>
+<rect x="270" y="390" width="190" height="44" rx="4" fill="#c7aeea" stroke="#6d28a8"/><text x="284" y="409" fill="#2a1245" font-weight="600">Socios</text><text x="284" y="425" fill="#2a1245" font-size="11.5">socios.html</text>
+<rect x="270" y="450" width="190" height="44" rx="4" fill="#c7aeea" stroke="#6d28a8"/><text x="284" y="469" fill="#2a1245" font-weight="600">Contacto</text><text x="284" y="485" fill="#2a1245" font-size="11.5">contacto.html</text>
+<rect x="270" y="510" width="190" height="44" rx="4" fill="#c7aeea" stroke="#6d28a8"/><text x="284" y="529" fill="#2a1245" font-weight="600">Preguntas frecuentes</text><text x="284" y="545" fill="#2a1245" font-size="11.5">faq.html</text>
+<rect x="270" y="570" width="190" height="44" rx="4" fill="#c7aeea" stroke="#6d28a8"/><text x="284" y="589" fill="#2a1245" font-weight="600">Información legal</text><text x="284" y="605" fill="#2a1245" font-size="11.5">legal.html</text>
+<rect x="540" y="120" width="190" height="44" rx="4" fill="#e6daf7" stroke="#6d28a8"/><text x="554" y="139" fill="#2a1245" font-weight="600">Equipo</text><text x="554" y="155" fill="#2a1245" font-size="11.5">equipo.html</text>
+<rect x="780" y="120" width="190" height="44" rx="4" fill="#fff" stroke="#6d28a8"/><text x="794" y="139" fill="#2a1245" font-weight="600">Gema Sánchez</text><text x="794" y="155" fill="#2a1245" font-size="11.5">gema-sanchez.html</text>
+<rect x="540" y="190" width="230" height="44" rx="4" fill="#e6daf7" stroke="#6d28a8"/><text x="554" y="209" fill="#2a1245" font-weight="600">Qué es un hash</text><text x="554" y="225" fill="#2a1245" font-size="11.5">blog-hash.html</text>
+<rect x="540" y="244" width="230" height="44" rx="4" fill="#e6daf7" stroke="#6d28a8"/><text x="554" y="263" fill="#2a1245" font-weight="600">Capturas de WhatsApp</text><text x="554" y="279" fill="#2a1245" font-size="11.5">blog-capturas-whatsapp.html</text>
+<rect x="540" y="298" width="230" height="44" rx="4" fill="#e6daf7" stroke="#6d28a8"/><text x="554" y="317" fill="#2a1245" font-weight="600">Cadena de custodia</text><text x="554" y="333" fill="#2a1245" font-size="11.5">blog-cadena-custodia.html</text>
+<rect x="540" y="352" width="230" height="44" rx="4" fill="#e6daf7" stroke="#6d28a8"/><text x="554" y="371" fill="#2a1245" font-weight="600">Caso de la factura</text><text x="554" y="387" fill="#2a1245" font-size="11.5">blog-caso-factura.html</text>
+<rect x="540" y="406" width="230" height="44" rx="4" fill="#e6daf7" stroke="#6d28a8"/><text x="554" y="425" fill="#2a1245" font-weight="600">Un sello que se dibuja solo</text><text x="554" y="441" fill="#2a1245" font-size="11.5">blog-como-nacio.html</text>
+<rect x="30" y="510" width="160" height="44" rx="4" fill="#fff" stroke="#6d28a8"/><text x="44" y="529" fill="#2a1245" font-weight="600">Mapa del sitio</text><text x="44" y="545" fill="#2a1245" font-size="11.5">sitemap.html</text>
+<rect x="30" y="570" width="160" height="44" rx="4" fill="#fff" stroke="#6d28a8"/><text x="44" y="589" fill="#2a1245" font-weight="600">Error 404</text><text x="44" y="605" fill="#2a1245" font-size="11.5">404.html</text>
+<text x="30" y="30" fill="#5a3f7c" font-size="13">El menú superior y el pie enlazan las secciones principales desde cualquier página.</text>
+<text x="30" y="494" fill="#5a3f7c" font-size="13">Fuera del menú principal</text></svg>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lacre: precinto para pruebas digitales</title>
+  <meta name="description" content="Lacre sella mensajes, correos y archivos con su huella SHA-256 para que cualquier cambio posterior se note.">
+  <meta name="theme-color" content="#c7aeea">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/global.css">
+</head>
+<body class="pagina-inicio">
+<header class="barra">
+  <div class="contenedor barra__fila">
+    <a class="marca" href="index.html"><img src="images/favicon.svg" width="36" height="36" alt=""> Lacre</a>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <ul>
+        <li><a href="public/producto.html">Producto</a></li>
+        <li><a href="public/startup.html">La startup</a></li>
+        <li><a href="public/equipo.html">Equipo</a></li>
+        <li><a href="public/blog.html">Blog</a></li>
+        <li><a href="public/socios.html">Socios</a></li>
+        <li><a href="public/contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+<section class="portada">
+  <div class="contenedor portada__rejilla">
+    <div class="portada__texto">
+      <h1>Que nadie pueda decir que tu prueba está manipulada</h1>
+      <p class="entradilla">Lacre precinta mensajes, correos y archivos con su huella digital en el momento en que los recibes. Si después cambia una sola letra, se nota.</p>
+      <p class="acciones">
+        <a class="boton" href="public/contacto.html?motivo=demo">Solicitar una demostración</a>
+        <a class="enlace-fuerte" href="public/producto.html">Ver cómo funciona</a>
+      </p>
+    </div>
+    <figure class="portada__figura">
+      <img src="images/sello.svg" width="320" height="320" alt="Sello de lacre morado cuyo dibujo se genera a partir de una huella SHA-256">
+      <figcaption>El dibujo de cada sello sale de la huella SHA-256 del contenido.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="seccion">
+  <div class="contenedor">
+    <h2>Una captura de pantalla se puede discutir</h2>
+    <p class="texto">Cualquiera puede editar una imagen o un chat exportado. Cuando la otra parte pone en duda la prueba, hay que demostrar de dónde salió y que nadie la ha tocado. Hacerlo meses después es caro, y a veces ya es imposible.</p>
+    <div class="tabla-marco" tabindex="0" role="region" aria-label="Comparación entre una captura y una prueba sellada">
+      <table class="comparativa">
+        <thead><tr><th scope="col">Si alguien pregunta…</th><th scope="col">Con una captura</th><th scope="col">Con una prueba sellada</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">¿Cuándo se obtuvo?</th><td>La fecha que diga el móvil</td><td>Un sello de tiempo emitido por un tercero</td></tr>
+          <tr><th scope="row">¿Se ha modificado?</th><td>No hay forma sencilla de saberlo</td><td>Se recalcula la huella y se compara</td></tr>
+          <tr><th scope="row">¿Quién la ha tenido?</th><td>Nadie lo apuntó</td><td>El registro de custodia, persona a persona</td></tr>
+          <tr><th scope="row">¿Qué recibe el perito?</th><td>Una imagen suelta</td><td>El original, el acta y el registro completo</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="seccion seccion--lila">
+  <div class="contenedor">
+    <h2>Del móvil al perito en cuatro pasos</h2>
+    <ol class="pasos">
+      <li><h3>Captura</h3><p>Subes el archivo o el chat exportado desde el dispositivo donde está el original.</p></li>
+      <li><h3>Sella</h3><p>Lacre calcula la huella SHA-256 y le añade un sello de tiempo.</p></li>
+      <li><h3>Custodia</h3><p>Cada consulta, descarga o entrega queda apuntada con nombre y hora.</p></li>
+      <li><h3>Entrega</h3><p>El perito recibe el original con su acta y puede verificarlo por su cuenta.</p></li>
+    </ol>
+    <p><a class="enlace-fuerte" href="public/producto.html">Ver el producto y los planes</a></p>
+  </div>
+</section>
+
+<section class="seccion">
+  <div class="contenedor">
+    <h2>Para quien necesita guardar una prueba hoy</h2>
+    <dl class="perfiles">
+      <div><dt>Despachos de abogados</dt><dd>El cliente llega con un chat en el móvil. Se sella en la primera reunión, antes de que lo borre, cambie de teléfono o lo reenvíe diez veces.</dd></div>
+      <div><dt>Pymes sin equipo forense</dt><dd>Ha entrado un correo fraudulento o alguien se ha llevado una base de datos. Lacre guía a la persona de sistemas para conservar lo importante sin estropearlo.</dd></div>
+      <div><dt>Peritos informáticos</dt><dd>El encargo empieza con material identificado, fechado y con su historial, en lugar de con un correo lleno de adjuntos sin contexto.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="seccion">
+  <div class="contenedor dos-columnas">
+    <div>
+      <h2>Desde el blog</h2>
+      <ul class="lista-enlaces">
+        <li><a href="public/blog-hash.html">Qué es un hash y por qué sirve como precinto</a></li>
+        <li><a href="public/blog-capturas-whatsapp.html">Por qué una captura de WhatsApp puede no bastar en un juicio</a></li>
+        <li><a href="public/blog-cadena-custodia.html">La cadena de custodia en una sola hoja</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Quién está detrás</h2>
+      <p>Lacre la dirige <a href="public/gema-sanchez.html">Gema Sánchez</a>, estudiante de Ingeniería Informática en la Universidad Francisco de Vitoria.</p>
+      <p><a class="enlace-fuerte" href="public/startup.html">Conocer la startup</a></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="contenedor pie__rejilla">
+    <div>
+      <p class="pie__marca">Lacre</p>
+      <p>Startup ficticia. Práctica universitaria de Gema Sánchez, Universidad Francisco de Vitoria, 2026.</p>
+    </div>
+    <nav aria-label="Pie de página">
+      <ul>
+        <li><a href="public/producto.html">Producto</a></li>
+        <li><a href="public/startup.html">La startup</a></li>
+        <li><a href="public/equipo.html">Equipo</a></li>
+        <li><a href="public/blog.html">Blog</a></li>
+        <li><a href="public/socios.html">Socios</a></li>
+        <li><a href="public/contacto.html">Contacto</a></li>
+        <li><a href="public/faq.html">Preguntas frecuentes</a></li>
+        <li><a href="public/legal.html">Información legal</a></li>
+        <li><a href="public/sitemap.html">Mapa del sitio</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

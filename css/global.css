@@ -1,0 +1,39 @@
+/* Hoja de estilos global. Primera versión: paleta, tipografía base y estructura. */
+:root {
+  --berenjena: #2a1245;
+  --lacre: #6d28a8;
+  --lila: #c7aeea;
+  --lila-claro: #e6daf7;
+  --papel: #f7f3fc;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--papel); color: var(--berenjena); font-family: system-ui, sans-serif; line-height: 1.6; }
+img { max-width: 100%; height: auto; }
+a { color: var(--lacre); }
+.contenedor { max-width: 70rem; margin: 0 auto; padding: 0 1.25rem; }
+.texto { max-width: 42rem; }
+
+.barra { background: var(--lila); padding: 0.75rem 0; }
+.barra__fila { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
+.barra ul, .pie ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin: 0; padding: 0; }
+.barra a { color: var(--berenjena); }
+.marca { display: flex; align-items: center; gap: 0.5rem; font-size: 1.4rem; font-weight: bold; text-decoration: none; }
+
+.portada, .cabecera-pagina, .perfil { background: var(--lila); padding: 2rem 0; }
+.portada__rejilla, .dos-columnas, .perfil__rejilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 2rem; }
+.seccion { padding: 2rem 0; }
+.seccion--lila { background: var(--lila-claro); }
+.boton { display: inline-block; background: var(--lacre); color: #fff; padding: 0.6rem 1rem; border: 0; border-radius: 4px; font: inherit; text-decoration: none; }
+
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid var(--lila); padding: 0.6rem; text-align: left; vertical-align: top; }
+.tabla-marco { overflow-x: auto; }
+.huella { font-family: monospace; overflow-wrap: anywhere; }
+.articulo { max-width: 44rem; padding-top: 2rem; padding-bottom: 2rem; }
+.campo { margin-bottom: 1rem; }
+.campo label { display: block; }
+.campo--casilla label { display: inline; }
+input[type="text"], input[type="email"], select, textarea { width: 100%; max-width: 36rem; padding: 0.5rem; font: inherit; }
+
+.pie { background: var(--berenjena); color: #fff; padding: 2rem 0; }
+.pie a { color: var(--lila); }

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Un sello que se dibuja solo | Lacre</title>
+  <meta name="description" content="Cómo una huella SHA-256 se convierte en un sello de lacre.">
+  <meta name="theme-color" content="#c7aeea">
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/global.css">
+</head>
+<body>
+<header class="barra">
+  <div class="contenedor barra__fila">
+    <a class="marca" href="../index.html"><img src="../images/favicon.svg" width="36" height="36" alt=""> Lacre</a>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <ul>
+        <li><a href="producto.html">Producto</a></li>
+        <li><a href="startup.html">La startup</a></li>
+        <li><a href="equipo.html">Equipo</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="socios.html">Socios</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+<article class="articulo contenedor">
+  <h1>Un sello que se dibuja solo</h1>
+  <p class="articulo__datos">Proyecto. Publicado el 29 de diciembre de 2026</p>
+  <p>Comparar dos huellas de 64 caracteres a simple vista es incómodo. Queríamos que se viera de un golpe que algo ha cambiado, así que el sello de Lacre se dibuja a partir de la propia huella.</p>
+  <figure class="articulo__figura"><img src="../images/sello.svg" width="200" height="200" alt="Sello morado de borde irregular"><img src="../images/sello-2.svg" width="200" height="200" alt="Sello morado con un borde y unos anillos distintos"><figcaption>Los sellos de dos mensajes que solo se diferencian en un número.</figcaption></figure>
+  <h2>Cómo se construye</h2>
+  <p>Una huella SHA-256 son 32 bytes, es decir, 32 números entre 0 y 255. Repartimos esos números alrededor de un círculo y cada uno empuja el borde un poco hacia fuera. Después, 25 de ellos deciden los cortes de los cinco anillos interiores.</p>
+  <h2>Para qué sirve y para qué no</h2>
+  <p>El dibujo es una ayuda visual. Dos sellos diferentes indican contenidos diferentes, pero para afirmar que dos archivos son iguales hay que comparar la huella completa, y eso es lo que hace la web.</p>
+  <h2>Hitos del proyecto</h2>
+  <ul class="lista">
+    <li>Elección del tema: la conservación de pruebas dentro de la informática forense.</li>
+    <li>Definición del producto, los planes y el mapa de navegación.</li>
+    <li>Primera versión de la web con todo su contenido.</li>
+    <li>Demostración de sellado, formulario, filtros y diseño definitivo.</li>
+  </ul>
+  <p class="articulo__volver"><a class="enlace-fuerte" href="blog.html">Volver al blog</a></p>
+</article>
+</main>
+<footer class="pie">
+  <div class="contenedor pie__rejilla">
+    <div>
+      <p class="pie__marca">Lacre</p>
+      <p>Startup ficticia. Práctica universitaria de Gema Sánchez, Universidad Francisco de Vitoria, 2026.</p>
+    </div>
+    <nav aria-label="Pie de página">
+      <ul>
+        <li><a href="producto.html">Producto</a></li>
+        <li><a href="startup.html">La startup</a></li>
+        <li><a href="equipo.html">Equipo</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="socios.html">Socios</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="faq.html">Preguntas frecuentes</a></li>
+        <li><a href="legal.html">Información legal</a></li>
+        <li><a href="sitemap.html">Mapa del sitio</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qué es un hash y por qué sirve como precinto | Lacre</title>
+  <meta name="description" content="Qué demuestra una huella SHA-256 y qué no.">
+  <meta name="theme-color" content="#c7aeea">
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/global.css">
+</head>
+<body>
+<header class="barra">
+  <div class="contenedor barra__fila">
+    <a class="marca" href="../index.html"><img src="../images/favicon.svg" width="36" height="36" alt=""> Lacre</a>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <ul>
+        <li><a href="producto.html">Producto</a></li>
+        <li><a href="startup.html">La startup</a></li>
+        <li><a href="equipo.html">Equipo</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="socios.html">Socios</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+<article class="articulo contenedor">
+  <h1>Qué es un hash y por qué sirve como precinto</h1>
+  <p class="articulo__datos">Guía. Publicado el 29 de diciembre de 2026</p>
+  <p>Un hash es el resultado de pasar un archivo por una función matemática que siempre devuelve un texto de la misma longitud. Con SHA-256 son 64 caracteres, da igual que el archivo sea un mensaje de una línea o una película.</p>
+  <h2>Tres propiedades que importan</h2>
+  <ul class="lista">
+    <li><strong>El mismo archivo da siempre el mismo hash.</strong> Por eso cualquiera puede repetir el cálculo y comprobarlo.</li>
+    <li><strong>Un cambio mínimo lo altera todo.</strong> No se parece al anterior ni da pistas de qué se ha tocado.</li>
+    <li><strong>No se puede recorrer al revés.</strong> Con el hash no se reconstruye el archivo, así que se puede compartir sin revelar el contenido.</li>
+  </ul>
+  <h2>Un ejemplo real</h2>
+  <p>Estas dos frases se diferencian en un número:</p>
+  <dl class="ejemplo-hash">
+    <dt>Te confirmo que el pago de 4.500 € se hará antes del viernes.</dt><dd class="huella"><span>db96a88c</span><span>f8749a6b</span><span>52120e1d</span><span>218ae51f</span><span>4814c376</span><span>9bf41328</span><span>8ab0897e</span><span>566e56cd</span></dd>
+    <dt>Te confirmo que el pago de 1.500 € se hará antes del viernes.</dt><dd class="huella"><span>5fdab3ec</span><span>ef2522ff</span><span>8c5eaca8</span><span>3dc7bad6</span><span>69c25d6b</span><span>0ad39546</span><span>729c69b4</span><span>d1d78cd2</span></dd>
+  </dl>
+  <h2>Qué no demuestra</h2>
+  <p>Un hash prueba que dos archivos son idénticos. No dice quién lo creó, cuándo, ni si lo que cuenta es cierto. Para la fecha hace falta un sello de tiempo, y para el recorrido, una cadena de custodia.</p>
+  <h2>No todos los algoritmos valen</h2>
+  <p>MD5 y SHA-1 todavía aparecen en informes, pero se sabe cómo fabricar dos archivos distintos con el mismo resultado. SHA-256 no tiene ese problema conocido, y por eso es el que usa Lacre.</p>
+  <h2>Para saber más</h2>
+  <ul class="lista"><li><a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final" target="_blank" rel="noopener">FIPS 180-4, el estándar que define SHA-256 (NIST)</a></li></ul>
+  <p class="articulo__volver"><a class="enlace-fuerte" href="blog.html">Volver al blog</a></p>
+</article>
+</main>
+<footer class="pie">
+  <div class="contenedor pie__rejilla">
+    <div>
+      <p class="pie__marca">Lacre</p>
+      <p>Startup ficticia. Práctica universitaria de Gema Sánchez, Universidad Francisco de Vitoria, 2026.</p>
+    </div>
+    <nav aria-label="Pie de página">
+      <ul>
+        <li><a href="producto.html">Producto</a></li>
+        <li><a href="startup.html">La startup</a></li>
+        <li><a href="equipo.html">Equipo</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="socios.html">Socios</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="faq.html">Preguntas frecuentes</a></li>
+        <li><a href="legal.html">Información legal</a></li>
+        <li><a href="sitemap.html">Mapa del sitio</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

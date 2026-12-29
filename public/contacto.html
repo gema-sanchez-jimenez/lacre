@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto | Lacre</title>
+  <meta name="description" content="Solicita una demostración o plantea tu consulta.">
+  <meta name="theme-color" content="#c7aeea">
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/global.css">
+</head>
+<body>
+<header class="barra">
+  <div class="contenedor barra__fila">
+    <a class="marca" href="../index.html"><img src="../images/favicon.svg" width="36" height="36" alt=""> Lacre</a>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <ul>
+        <li><a href="producto.html">Producto</a></li>
+        <li><a href="startup.html">La startup</a></li>
+        <li><a href="equipo.html">Equipo</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="socios.html">Socios</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+<header class="cabecera-pagina"><div class="contenedor">
+  <h1>Contacto</h1>
+  <p class="entradilla">Pide una demostración, pregunta lo que necesites o propón una colaboración.</p>
+</div></header>
+<section class="seccion"><div class="contenedor contacto">
+  <form id="formulario" action="mailto:9508351@alumnos.ufv.es" method="post" enctype="text/plain">
+    <p class="ayuda">Todos los campos son obligatorios salvo la organización.</p>
+    <div class="campo"><label for="nombre">Nombre</label><input id="nombre" name="nombre" type="text" autocomplete="name" required></div>
+    <div class="campo"><label for="email">Correo electrónico</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+    <div class="campo"><label for="organizacion">Organización (opcional)</label><input id="organizacion" name="organizacion" type="text" autocomplete="organization"></div>
+    <div class="campo"><label for="motivo">Motivo</label>
+      <select id="motivo" name="motivo" required>
+        <option value="">Elige una opción</option>
+        <option value="demo">Solicitar una demostración</option>
+        <option value="info">Pedir información</option>
+        <option value="colaborar">Proponer una colaboración</option>
+        <option value="otro">Otra consulta</option>
+      </select></div>
+    <div class="campo"><label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" rows="6" minlength="20" maxlength="1000" required></textarea>
+    </div>
+    <div class="campo campo--casilla"><input id="privacidad" name="privacidad" type="checkbox" required><label for="privacidad">He leído la <a href="legal.html#privacidad">política de privacidad</a></label></div>
+    <button class="boton" type="submit">Preparar consulta</button>
+  </form>
+  <aside class="contacto__lateral">
+    <h2>Escríbenos directamente</h2>
+    <p><a href="mailto:9508351@alumnos.ufv.es?subject=Consulta%20sobre%20Lacre">9508351@alumnos.ufv.es</a></p>
+    <p>No adjuntes pruebas reales ni datos de terceros. Lacre es un proyecto académico.</p>
+    <p>Puede que tu duda ya esté en las <a href="faq.html">preguntas frecuentes</a>.</p>
+  </aside>
+</div></section>
+</main>
+<footer class="pie">
+  <div class="contenedor pie__rejilla">
+    <div>
+      <p class="pie__marca">Lacre</p>
+      <p>Startup ficticia. Práctica universitaria de Gema Sánchez, Universidad Francisco de Vitoria, 2026.</p>
+    </div>
+    <nav aria-label="Pie de página">
+      <ul>
+        <li><a href="producto.html">Producto</a></li>
+        <li><a href="startup.html">La startup</a></li>
+        <li><a href="equipo.html">Equipo</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="socios.html">Socios</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="faq.html">Preguntas frecuentes</a></li>
+        <li><a href="legal.html">Información legal</a></li>
+        <li><a href="sitemap.html">Mapa del sitio</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
