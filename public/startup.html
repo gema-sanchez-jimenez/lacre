@@ -8,15 +8,19 @@
   <meta name="theme-color" content="#c7aeea">
   <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/paginas.css">
+  <script src="../js/menu.js" defer></script>
 </head>
 <body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="barra">
   <div class="contenedor barra__fila">
     <a class="marca" href="../index.html"><img src="../images/favicon.svg" width="36" height="36" alt=""> Lacre</a>
+      <button class="menu-boton" type="button" id="menu-boton" aria-expanded="false" aria-controls="menu" hidden>Menú</button>
     <nav id="menu" class="menu" aria-label="Principal">
       <ul>
         <li><a href="producto.html">Producto</a></li>
-        <li><a href="startup.html">La startup</a></li>
+        <li><a href="startup.html" aria-current="page">La startup</a></li>
         <li><a href="equipo.html">Equipo</a></li>
         <li><a href="blog.html">Blog</a></li>
         <li><a href="socios.html">Socios</a></li>
@@ -26,6 +30,7 @@
   </div>
 </header>
 <main id="contenido">
+  <nav class="migas contenedor" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li aria-current="page">La startup</li></ol></nav>
 <header class="cabecera-pagina"><div class="contenedor">
   <h1>La startup</h1>
   <p class="entradilla">Lacre toma su nombre de la cera con la que se cerraban las cartas. El sello no impedía abrirlas, pero hacía imposible disimularlo. Queremos lo mismo para una prueba digital.</p>
@@ -54,9 +59,9 @@
 </div></section>
 <section class="seccion"><div class="contenedor">
   <h2>Modelo de negocio</h2>
-  <p class="texto">Lacre cobra por conservar y verificar, nunca por los datos. Verificar un acta es gratis para que cualquiera pueda comprobarla.</p>
+  <p class="texto">Lacre cobra por sellar y conservar, nunca por los datos. Verificar un acta es gratis para que cualquiera pueda comprobarla.</p>
   <div class="tabla-marco" tabindex="0" role="region" aria-label="Fuentes de ingresos">
-  <table>
+  <table class="tabla-compacta">
     <thead><tr><th scope="col">Ingreso</th><th scope="col">Quién paga</th><th scope="col">Por qué</th></tr></thead>
     <tbody>
       <tr><th scope="row">Pago por evidencia</th><td>Particulares</td><td>Tienen un problema puntual y no quieren una suscripción</td></tr>

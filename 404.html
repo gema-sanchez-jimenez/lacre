@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Página no encontrada | Lacre</title>
+  <!-- GitHub Pages muestra este archivo para cualquier ruta que no exista, a cualquier profundidad.
+       Las rutas relativas fallarían, así que los estilos van aquí y el enlace se calcula abajo. -->
+  <style>
+    body { display: grid; min-height: 100vh; margin: 0; padding: 1.5rem; place-content: center; background: #c7aeea; color: #2a1245; font: 1.1rem/1.6 system-ui, sans-serif; }
+    main { max-width: 34rem; }
+    h1 { margin: 1rem 0 0.8rem; font: 400 clamp(2.2rem, 7vw, 3.4rem)/1.1 "Young Serif", Georgia, serif; }
+    a { display: inline-block; padding: 0.75rem 1.3rem; border-radius: 4px; background: #6d28a8; color: #fff; font-weight: 600; text-decoration: none; }
+    a:hover { background: #4a1780; }
+    a:focus-visible { outline: 3px solid #2a1245; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <svg viewBox="0 0 120 120" width="120" height="120" aria-hidden="true"><path d="M58 8C30 10 10 34 12 62s24 48 46 47l-6-22 9-16-12-17 11-18-7-14Z" fill="#6d28a8" transform="translate(-4 3) rotate(-4 60 60)"/><path d="M66 9c27 3 46 27 43 54s-22 47-47 46l-6-22 9-16-12-17 11-18-6-14Z" fill="#4a1780" transform="translate(6 2) rotate(4 60 60)"/></svg>
+    <h1>Esta página no existe</h1>
+    <p>Puede que la dirección esté mal escrita o que la página haya cambiado de sitio.</p>
+    <p><a id="volver" href="/">Volver al inicio</a></p>
+  </main>
+  <script>
+    // En github.io la web cuelga de /nombre-del-repositorio/; en un dominio propio, de la raíz.
+    const carpeta = location.pathname.split("/")[1];
+    if (location.hostname.endsWith(".github.io") && carpeta) {
+      document.getElementById("volver").href = `/${carpeta}/`;
+    }
+  </script>
+</body>
+</html>

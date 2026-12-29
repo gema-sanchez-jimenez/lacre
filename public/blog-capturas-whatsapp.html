@@ -8,17 +8,21 @@
   <meta name="theme-color" content="#c7aeea">
   <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/paginas.css">
+  <script src="../js/menu.js" defer></script>
 </head>
 <body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="barra">
   <div class="contenedor barra__fila">
     <a class="marca" href="../index.html"><img src="../images/favicon.svg" width="36" height="36" alt=""> Lacre</a>
+      <button class="menu-boton" type="button" id="menu-boton" aria-expanded="false" aria-controls="menu" hidden>Menú</button>
     <nav id="menu" class="menu" aria-label="Principal">
       <ul>
         <li><a href="producto.html">Producto</a></li>
         <li><a href="startup.html">La startup</a></li>
         <li><a href="equipo.html">Equipo</a></li>
-        <li><a href="blog.html">Blog</a></li>
+        <li><a href="blog.html" aria-current="true">Blog</a></li>
         <li><a href="socios.html">Socios</a></li>
         <li><a href="contacto.html">Contacto</a></li>
       </ul>
@@ -26,6 +30,7 @@
   </div>
 </header>
 <main id="contenido">
+  <nav class="migas contenedor" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li><a href="blog.html">Blog</a></li><li aria-current="page">Por qué una captura de WhatsApp puede no bastar en un juicio</li></ol></nav>
 <article class="articulo contenedor">
   <h1>Por qué una captura de WhatsApp puede no bastar en un juicio</h1>
   <p class="articulo__datos">Análisis. Publicado el 29 de diciembre de 2026</p>

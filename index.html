@@ -8,11 +8,17 @@
   <meta name="theme-color" content="#c7aeea">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/inicio.css">
+  <script src="js/menu.js" defer></script>
+  <script src="js/sello.js" defer></script>
+  <script src="js/inicio.js" defer></script>
 </head>
 <body class="pagina-inicio">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="barra">
   <div class="contenedor barra__fila">
     <a class="marca" href="index.html"><img src="images/favicon.svg" width="36" height="36" alt=""> Lacre</a>
+      <button class="menu-boton" type="button" id="menu-boton" aria-expanded="false" aria-controls="menu" hidden>Menú</button>
     <nav id="menu" class="menu" aria-label="Principal">
       <ul>
         <li><a href="public/producto.html">Producto</a></li>
@@ -36,10 +42,23 @@
         <a class="enlace-fuerte" href="public/producto.html">Ver cómo funciona</a>
       </p>
     </div>
-    <figure class="portada__figura">
-      <img src="images/sello.svg" width="320" height="320" alt="Sello de lacre morado cuyo dibujo se genera a partir de una huella SHA-256">
-      <figcaption>El dibujo de cada sello sale de la huella SHA-256 del contenido.</figcaption>
-    </figure>
+    <div class="demo" id="demo" data-estado="integro">
+      <div class="demo__hoja">
+        <label for="demo-mensaje">Este mensaje está sellado. Prueba a cambiar una letra.</label>
+        <textarea id="demo-mensaje" rows="3" spellcheck="false" autocomplete="off">Te confirmo que el pago de 4.500 € se hará antes del viernes.</textarea>
+        <dl class="demo__huellas">
+          <dt>Huella en el acta</dt>
+          <dd class="huella" id="demo-original"><span>db96a88c</span><span>f8749a6b</span><span>52120e1d</span><span>218ae51f</span><span>4814c376</span><span>9bf41328</span><span>8ab0897e</span><span>566e56cd</span></dd>
+          <dt>Huella del mensaje ahora</dt>
+          <dd class="huella" id="demo-actual"><span>db96a88c</span><span>f8749a6b</span><span>52120e1d</span><span>218ae51f</span><span>4814c376</span><span>9bf41328</span><span>8ab0897e</span><span>566e56cd</span></dd>
+        </dl>
+        <div class="demo__pie">
+          <p class="demo__estado" id="demo-estado" role="status">Sello íntegro: el mensaje es el original.</p>
+          <button class="boton boton--linea" type="button" id="demo-restaurar" hidden>Restaurar el original</button>
+        </div>
+      </div>
+      <div class="demo__sello" id="demo-sello" aria-hidden="true"><img src="images/sello.svg" width="220" height="220" alt=""></div>
+    </div>
   </div>
 </section>
 
@@ -48,7 +67,7 @@
     <h2>Una captura de pantalla se puede discutir</h2>
     <p class="texto">Cualquiera puede editar una imagen o un chat exportado. Cuando la otra parte pone en duda la prueba, hay que demostrar de dónde salió y que nadie la ha tocado. Hacerlo meses después es caro, y a veces ya es imposible.</p>
     <div class="tabla-marco" tabindex="0" role="region" aria-label="Comparación entre una captura y una prueba sellada">
-      <table class="comparativa">
+      <table class="comparativa tabla-compacta">
         <thead><tr><th scope="col">Si alguien pregunta…</th><th scope="col">Con una captura</th><th scope="col">Con una prueba sellada</th></tr></thead>
         <tbody>
           <tr><th scope="row">¿Cuándo se obtuvo?</th><td>La fecha que diga el móvil</td><td>Un sello de tiempo emitido por un tercero</td></tr>

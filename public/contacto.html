@@ -8,11 +8,16 @@
   <meta name="theme-color" content="#c7aeea">
   <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/paginas.css">
+  <script src="../js/menu.js" defer></script>
+  <script src="../js/contacto.js" defer></script>
 </head>
 <body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="barra">
   <div class="contenedor barra__fila">
     <a class="marca" href="../index.html"><img src="../images/favicon.svg" width="36" height="36" alt=""> Lacre</a>
+      <button class="menu-boton" type="button" id="menu-boton" aria-expanded="false" aria-controls="menu" hidden>Menú</button>
     <nav id="menu" class="menu" aria-label="Principal">
       <ul>
         <li><a href="producto.html">Producto</a></li>
@@ -20,12 +25,13 @@
         <li><a href="equipo.html">Equipo</a></li>
         <li><a href="blog.html">Blog</a></li>
         <li><a href="socios.html">Socios</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="contacto.html" aria-current="page">Contacto</a></li>
       </ul>
     </nav>
   </div>
 </header>
 <main id="contenido">
+  <nav class="migas contenedor" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li aria-current="page">Contacto</li></ol></nav>
 <header class="cabecera-pagina"><div class="contenedor">
   <h1>Contacto</h1>
   <p class="entradilla">Pide una demostración, pregunta lo que necesites o propón una colaboración.</p>
@@ -45,10 +51,18 @@
         <option value="otro">Otra consulta</option>
       </select></div>
     <div class="campo"><label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" rows="6" minlength="20" maxlength="1000" required></textarea>
+      <p class="ayuda" id="contador">Entre 20 y 1.000 caracteres.</p>
     </div>
     <div class="campo campo--casilla"><input id="privacidad" name="privacidad" type="checkbox" required><label for="privacidad">He leído la <a href="legal.html#privacidad">política de privacidad</a></label></div>
     <button class="boton" type="submit">Preparar consulta</button>
   </form>
+  <div class="confirmacion" id="confirmacion" tabindex="-1" hidden>
+    <h2>Tu consulta está lista</h2>
+    <p>Esta web no envía ni guarda datos. Para que nos llegue, ábrela en tu programa de correo y envíala desde ahí.</p>
+    <dl id="resumen"></dl>
+    <p class="acciones"><a class="boton" id="abrir-correo" href="mailto:9508351@alumnos.ufv.es">Abrir en mi correo</a>
+    <button class="boton boton--linea" type="button" id="editar">Corregir la consulta</button></p>
+  </div>
   <aside class="contacto__lateral">
     <h2>Escríbenos directamente</h2>
     <p><a href="mailto:9508351@alumnos.ufv.es?subject=Consulta%20sobre%20Lacre">9508351@alumnos.ufv.es</a></p>

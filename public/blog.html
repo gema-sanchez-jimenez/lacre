@@ -8,17 +8,22 @@
   <meta name="theme-color" content="#c7aeea">
   <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/paginas.css">
+  <script src="../js/menu.js" defer></script>
+  <script src="../js/blog.js" defer></script>
 </head>
 <body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="barra">
   <div class="contenedor barra__fila">
     <a class="marca" href="../index.html"><img src="../images/favicon.svg" width="36" height="36" alt=""> Lacre</a>
+      <button class="menu-boton" type="button" id="menu-boton" aria-expanded="false" aria-controls="menu" hidden>Menú</button>
     <nav id="menu" class="menu" aria-label="Principal">
       <ul>
         <li><a href="producto.html">Producto</a></li>
         <li><a href="startup.html">La startup</a></li>
         <li><a href="equipo.html">Equipo</a></li>
-        <li><a href="blog.html">Blog</a></li>
+        <li><a href="blog.html" aria-current="page">Blog</a></li>
         <li><a href="socios.html">Socios</a></li>
         <li><a href="contacto.html">Contacto</a></li>
       </ul>
@@ -26,11 +31,20 @@
   </div>
 </header>
 <main id="contenido">
+  <nav class="migas contenedor" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li aria-current="page">Blog</li></ol></nav>
 <header class="cabecera-pagina"><div class="contenedor">
   <h1>Blog</h1>
   <p class="entradilla">Guías y análisis sobre pruebas digitales, y lo que vamos aprendiendo al construir Lacre.</p>
 </div></header>
 <section class="seccion"><div class="contenedor">
+  <div class="filtros" id="filtros" role="group" aria-label="Filtrar artículos por tema">
+    <button type="button" data-tema="todos" aria-pressed="true">Todos</button>
+    <button type="button" data-tema="guia" aria-pressed="false">Guías</button>
+    <button type="button" data-tema="analisis" aria-pressed="false">Análisis</button>
+    <button type="button" data-tema="caso" aria-pressed="false">Casos de uso</button>
+    <button type="button" data-tema="proyecto" aria-pressed="false">Proyecto</button>
+  </div>
+  <p class="ayuda" id="filtros-estado" role="status"></p>
   <div class="articulos" id="articulos">
     <article data-tema="guia"><p class="articulos__tema">Guía</p><div><h2><a href="blog-hash.html">Qué es un hash y por qué sirve como precinto</a></h2><p>Una huella de 64 caracteres que cambia por completo si tocas una coma. Qué demuestra y qué no.</p></div></article>
     <article data-tema="analisis"><p class="articulos__tema">Análisis</p><div><h2><a href="blog-capturas-whatsapp.html">Por qué una captura de WhatsApp puede no bastar en un juicio</a></h2><p>Lo que dijo el Tribunal Supremo en 2015, y el matiz que añadió después.</p></div></article>

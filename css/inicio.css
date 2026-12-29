@@ -1,0 +1,30 @@
+/* inicio.css: portada y demostración del sello */
+.portada { background: var(--lila); padding-block: clamp(1.5rem, 4vw, 3rem) clamp(4.5rem, 8vw, 6.5rem); }
+.portada__rejilla { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 3rem 4rem; align-items: center; }
+.portada h1 { font-size: clamp(2.4rem, 5.2vw, 4rem); line-height: 1.06; margin-bottom: 1.4rem; }
+.portada .entradilla { margin-bottom: 1.8rem; }
+.portada .enlace-fuerte { color: var(--berenjena); }
+
+.demo { position: relative; }
+.demo__hoja { background: var(--hoja); padding: clamp(1.25rem, 3vw, 2rem); }
+.demo label { display: block; font-weight: 600; margin-bottom: 0.7rem; }
+.demo textarea { display: block; width: 100%; resize: vertical; padding: 0.9rem 1rem; border: 2px solid var(--lila); border-radius: 4px 16px 16px 16px; background: var(--papel); color: var(--berenjena); font: 500 1.15rem/1.45 var(--texto); }
+.demo textarea:focus { border-color: var(--lacre); outline: none; }
+.demo__huellas { margin-top: 1.3rem; }
+.demo__huellas dt { font-size: 0.95rem; color: var(--violeta); }
+.demo__huellas dd { margin-bottom: 0.8rem; }
+.demo__pie { min-height: 7.5rem; padding-right: 11.5rem; }
+.demo__estado { font-weight: 600; margin-bottom: 0.8rem; }
+.demo.roto .demo__estado { color: var(--rotura); }
+.demo__sello { position: absolute; right: -1rem; bottom: -3rem; width: 13rem; pointer-events: none; }
+
+.comparativa td:last-child, .comparativa th:last-child { background: var(--lila-claro); font-weight: 600; }
+.comparativa td:nth-child(2) { color: var(--violeta); }
+
+@media (max-width: 60rem) {
+  .portada__rejilla { grid-template-columns: 1fr; }
+}
+@media (max-width: 34rem) {
+  .demo__pie { min-height: 8rem; padding-right: 7.5rem; }
+  .demo__sello { width: 9.5rem; right: -0.75rem; bottom: -2.5rem; }
+}

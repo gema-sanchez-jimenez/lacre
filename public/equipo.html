@@ -8,16 +8,20 @@
   <meta name="theme-color" content="#c7aeea">
   <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/paginas.css">
+  <script src="../js/menu.js" defer></script>
 </head>
 <body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="barra">
   <div class="contenedor barra__fila">
     <a class="marca" href="../index.html"><img src="../images/favicon.svg" width="36" height="36" alt=""> Lacre</a>
+      <button class="menu-boton" type="button" id="menu-boton" aria-expanded="false" aria-controls="menu" hidden>Menú</button>
     <nav id="menu" class="menu" aria-label="Principal">
       <ul>
         <li><a href="producto.html">Producto</a></li>
         <li><a href="startup.html">La startup</a></li>
-        <li><a href="equipo.html">Equipo</a></li>
+        <li><a href="equipo.html" aria-current="page">Equipo</a></li>
         <li><a href="blog.html">Blog</a></li>
         <li><a href="socios.html">Socios</a></li>
         <li><a href="contacto.html">Contacto</a></li>
@@ -26,6 +30,7 @@
   </div>
 </header>
 <main id="contenido">
+  <nav class="migas contenedor" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li><a href="startup.html">La startup</a></li><li aria-current="page">Equipo</li></ol></nav>
 <header class="cabecera-pagina"><div class="contenedor">
   <h1>Equipo</h1>
   <p class="entradilla">De momento somos una persona, y se nota en lo que hacemos: un producto pequeño, bien explicado y fácil de comprobar.</p>
@@ -36,7 +41,7 @@
     <div>
       <h2><a href="gema-sanchez.html">Gema Sánchez</a></h2>
       <p class="integrante__rol">CEO y fundadora</p>
-      <p>Estudiante de segundo de Ingeniería Informática en la Universidad Francisco de Vitoria. Define el producto, coordina todas las áreas y ha llevado esta web de la idea a la publicación.</p>
+      <p>Estudiante de segundo de Ingeniería Informática en la Universidad Francisco de Vitoria. Define el producto y coordina todas las áreas de la startup.</p>
       <p><a class="enlace-fuerte" href="gema-sanchez.html">Ver su perfil y currículum</a></p>
     </div>
   </article>

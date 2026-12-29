@@ -8,14 +8,20 @@
   <meta name="theme-color" content="#c7aeea">
   <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/producto.css">
+  <script src="../js/menu.js" defer></script>
+  <script src="../js/sello.js" defer></script>
+  <script src="../js/producto.js" defer></script>
 </head>
 <body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="barra">
   <div class="contenedor barra__fila">
     <a class="marca" href="../index.html"><img src="../images/favicon.svg" width="36" height="36" alt=""> Lacre</a>
+      <button class="menu-boton" type="button" id="menu-boton" aria-expanded="false" aria-controls="menu" hidden>Menú</button>
     <nav id="menu" class="menu" aria-label="Principal">
       <ul>
-        <li><a href="producto.html">Producto</a></li>
+        <li><a href="producto.html" aria-current="page">Producto</a></li>
         <li><a href="startup.html">La startup</a></li>
         <li><a href="equipo.html">Equipo</a></li>
         <li><a href="blog.html">Blog</a></li>
@@ -26,6 +32,7 @@
   </div>
 </header>
 <main id="contenido">
+  <nav class="migas contenedor" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li aria-current="page">Producto</li></ol></nav>
 <header class="cabecera-pagina"><div class="contenedor">
   <h1>Un precinto para pruebas digitales</h1>
   <p class="entradilla">Lacre es una aplicación web que conserva mensajes, correos, fotos y archivos de forma que se pueda comprobar, meses después, que siguen igual que el primer día.</p>
@@ -47,6 +54,32 @@
     <li><h3>Custodia</h3><p>El original se guarda cifrado y en solo lectura. El registro de accesos se encadena: borrar una línea rompe las siguientes.</p></li>
     <li><h3>Entrega</h3><p>Generas un paquete con el original, el acta y el registro. Cualquiera puede verificarlo sin tener cuenta.</p></li>
   </ol>
+</div></section>
+<section class="seccion" id="banco"><div class="contenedor">
+  <h2>Pruébalo con un archivo tuyo</h2>
+  <p class="texto">Esta parte funciona de verdad. El cálculo se hace en tu navegador: el archivo no se sube a ningún sitio.</p>
+  <div class="banco" id="banco-pruebas">
+    <div class="banco__paso">
+      <label for="archivo-original"><strong>1. Elige el archivo que quieres sellar</strong></label>
+      <input type="file" id="archivo-original">
+      <div id="acta" class="acta-mini" hidden>
+        <div class="acta-mini__sello" id="acta-sello" aria-hidden="true"></div>
+        <dl>
+          <dt>Archivo</dt><dd id="acta-nombre"></dd>
+          <dt>Tamaño</dt><dd id="acta-tamano"></dd>
+          <dt>Fecha (reloj de tu equipo)</dt><dd id="acta-fecha"></dd>
+          <dt>Huella SHA-256</dt><dd class="huella" id="acta-hash"></dd>
+        </dl>
+        <button type="button" class="boton boton--linea" id="acta-descargar">Descargar el acta</button>
+      </div>
+    </div>
+    <div class="banco__paso">
+      <label for="archivo-copia"><strong>2. Compara con otra copia</strong></label>
+      <input type="file" id="archivo-copia" disabled>
+      <p class="ayuda" id="copia-ayuda">Primero sella un archivo. Después elige la misma copia, o una modificada, y mira qué pasa.</p>
+    </div>
+    <p class="banco__resultado" id="banco-resultado" role="status"></p>
+  </div>
 </div></section>
 <section class="seccion"><div class="contenedor dos-columnas">
   <div>
@@ -100,6 +133,14 @@
       <tr><th scope="row">Pensado para</th><td>Particulares</td><td>Abogados y peritos</td><td>Empresas con equipo de sistemas</td></tr>
     </tbody>
   </table>
+  </div>
+  <div class="calculadora" id="calculadora">
+    <label for="calc-numero">¿Cuántas evidencias sellarías al mes?</label>
+    <div class="calculadora__control">
+      <input type="range" id="calc-numero" min="1" max="300" value="12">
+      <output for="calc-numero" id="calc-valor">12</output>
+    </div>
+    <p id="calc-resultado" class="calculadora__resultado" aria-live="polite"></p>
   </div>
   <p><a class="boton" href="contacto.html?motivo=demo">Solicitar una demostración</a></p>
 </div></section>

@@ -1,0 +1,35 @@
+/* producto.css: banco de pruebas, acta de ejemplo, planes y calculadora */
+.banco { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 1.5rem 3rem; margin-top: 1.8rem; padding: clamp(1.25rem, 3vw, 2rem); border: 2px solid var(--lacre); background: var(--hoja); }
+.banco__paso > label { display: block; margin-bottom: 0.7rem; }
+.banco input[type="file"] { width: 100%; padding: 0.9rem; border: 2px dashed var(--lila); border-radius: 4px; background: var(--papel); font: inherit; color: var(--berenjena); }
+.banco input[type="file"]:disabled { opacity: 0.55; }
+.banco input::file-selector-button { margin-right: 1rem; padding: 0.45rem 0.9rem; border: 0; border-radius: 4px; background: var(--lacre); color: #fff; font: 600 0.95rem var(--texto); cursor: pointer; }
+.banco input:disabled::file-selector-button { background: var(--violeta); cursor: not-allowed; }
+.banco .ayuda { margin-top: 0.7rem; }
+.banco__resultado { grid-column: 1 / -1; margin: 1.2rem 0 0; font-weight: 600; font-size: 1.1rem; }
+.banco__resultado:empty { display: none; }
+.banco__resultado.mal { color: var(--rotura); }
+.acta-mini { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 0.5rem 1.3rem; margin-top: 1.3rem; }
+.acta-mini dt { font-size: 0.95rem; color: var(--violeta); }
+.acta-mini dd { margin-bottom: 0.5rem; overflow-wrap: anywhere; }
+.acta-mini .boton { grid-column: 2; justify-self: start; }
+
+.acta__hoja { position: relative; background: var(--hoja); border: 1px solid var(--lila); padding: 2rem 2rem 7.5rem; }
+.acta__titulo { font: 400 1.4rem/1.2 var(--titulos); padding-bottom: 0.9rem; border-bottom: 2px solid var(--lacre); }
+.acta dt { font-size: 0.95rem; color: var(--violeta); }
+.acta dd { margin-bottom: 0.8rem; }
+.acta img { position: absolute; right: 1.25rem; bottom: 1rem; }
+.acta figcaption { margin-top: 0.6rem; color: var(--violeta); font-size: 0.95rem; }
+
+.planes thead th { font: 400 1.35rem/1.2 var(--titulos); }
+.planes thead td { border-bottom: 2px solid var(--lacre); }
+.planes__precio td { font-weight: 700; font-size: 1.1rem; }
+.planes [data-elegido] { background: var(--hoja); }
+
+.calculadora { max-width: 42rem; margin-block: 2.2rem; }
+.calculadora label { font: 400 1.3rem/1.3 var(--titulos); }
+.calculadora__control { display: flex; align-items: center; gap: 1.2rem; margin-block: 0.8rem; }
+.calculadora input { flex: 1; min-width: 0; height: 2rem; accent-color: var(--lacre); }
+.calculadora output { min-width: 3.6rem; font: 400 2rem/1 var(--titulos); color: var(--lacre); text-align: right; }
+
+@media (max-width: 34rem) { .acta-mini { grid-template-columns: 1fr; } .acta-mini__sello { width: 7.5rem; } .acta-mini .boton { grid-column: 1; } }
