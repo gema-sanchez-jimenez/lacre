@@ -6,6 +6,8 @@ Lacre es una startup ficticia de informática forense que precinta pruebas digit
 - **Repositorio:** `https://github.com/gema-sanchez-jimenez/lacre`
 - **Integrante:** Gema Sánchez, CEO ([9508351@alumnos.ufv.es](mailto:9508351@alumnos.ufv.es))
 
+IMPORTANTE: el dia 30/12, a varios alumnos nos estaba dando problemas Github a la hora de publicar la pagina web. En mi caso, tuve que desactivar las actions del repositorio, por lo cual si ves algo raro durante la correccion, probablemente se deba a eso.
+
 ## Índice
 
 1. [Descripción de la startup](#1-descripción-de-la-startup)
