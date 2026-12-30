@@ -1,9 +1,9 @@
 # Lacre
 
-Práctica 2, «Tu primera startup digital». Lacre es una startup ficticia de informática forense que precinta pruebas digitales con su huella SHA-256 para que cualquier cambio posterior se note.
+Lacre es una startup ficticia de informática forense que precinta pruebas digitales con su huella SHA-256 para que cualquier cambio posterior se note.
 
-- **Web publicada:** `https://TU-USUARIO.github.io/lacre/`
-- **Repositorio:** `https://github.com/TU-USUARIO/lacre`
+- **Web publicada:** `https://gema-sanchez-jimenez.github.io/lacre/`
+- **Repositorio:** `https://github.com/gema-sanchez-jimenez/lacre`
 - **Integrante:** Gema Sánchez, CEO ([9508351@alumnos.ufv.es](mailto:9508351@alumnos.ufv.es))
 
 ## Índice
@@ -78,14 +78,7 @@ images/             Retrato, logotipo, sellos y mapa de navegación
 
 ## 5. Criterios de asignación de roles
 
-El proyecto es individual, así que Gema Sánchez asume todas las responsabilidades. Se le asigna el rol de CEO porque el trabajo principal es decidir qué problema se resuelve, para quién y qué no debe prometer el producto.
-
-| Área | Responsabilidad en la práctica | Por qué encaja |
-| --- | --- | --- |
-| Dirección | Definir producto, planes y mensaje | Interés por la ciberseguridad y la informática forense |
-| Producto y tecnología | HTML, CSS, JavaScript y publicación | Segundo curso de Ingeniería Informática |
-| Laboratorio forense | Contenido sobre huellas y cadena de custodia | Continuidad con la Práctica 1 |
-| Legal y clientes | Textos legales, preguntas frecuentes y contacto | Necesario para que la web sea completa y honesta |
+Al ser dispensada, asumo todos los roles necesarios para la realización del trabajo.
 
 ## 6. Tecnologías utilizadas
 
